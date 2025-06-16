@@ -11,7 +11,7 @@ import Animated, {
 import { ThemedText } from '@/components/ThemedText';
 
 export function HelloWave() {
-  const rotationAnimation = useSharedValue(0);
+  const rotationAnimation = useSharedValue(0);a
 
   useEffect(() => {
     rotationAnimation.value = withRepeat(

@@ -12,6 +12,13 @@
     "**/*.ts",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "expo-env.d.ts", 
+    "app/index.jsx",
+    "app/login.jsx",
+    "app/register.jsx",
+    "app/home.jsx",
+    "app/transaction.jsx",
+    "app/member.jsx",
+    "app/profile.jsx",
   ]
 }
